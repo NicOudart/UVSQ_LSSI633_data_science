@@ -213,7 +213,9 @@ C'est pourquoi dans un cas déséquilibré, on préfèrera utiliser un duo de sc
 
 ### Précision-rappel et score F1
 
-Si la classe considérée est **majoritaire**, ou si pour notre application nous préférons **réduire les faux positifs** quitte à augmenter les faux négatifs, on utilisera plutôt les indicateurs de **précision** et de **rappel**.
+Si pour notre application nous préférons **réduire les faux positifs** quitte à augmenter les faux négatifs, on utilisera plutôt l'indicateur de **précision**.
+
+Si pour notre application nous préférons **réduire les faux négatifs** quitte à augmenter les faux positifs, on utilisera plutôt l'indicateurs de **rappel**.
 
 |Définitions|
 |:-|
@@ -235,6 +237,8 @@ Si on veut obtenir un compromis donnant une précision et un rappel similaires, 
 $F_1 = \frac{2}{\frac{1}{precision}+\frac{1}{rappel}}$
 
 C'est ce que l'on appelle le **score F1**.
+
+On le préfère à l'exactitude dans les cas où la classe considérée est **ultra-minoritaire**.
 
 Mais si on veut trouver un compromis donnant une précision et un rappel en particulier, il faut utiliser une **courbe précision-rappel**.
 
